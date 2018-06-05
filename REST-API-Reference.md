@@ -1,5 +1,5 @@
 ## Authenticate user
-Authenticates a user given a username and password.
+Purpose: Authenticates a user given a username and password.
 
 * **URL**
 
