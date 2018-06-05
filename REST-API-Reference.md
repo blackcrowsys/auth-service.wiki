@@ -10,8 +10,6 @@ Purpose: Authenticates a user given a username and password.
     `POST`
 
 * **Request Body**
-    
-    200 Response with body.
 
     ```
     {
@@ -22,11 +20,14 @@ Purpose: Authenticates a user given a username and password.
 
 * **Success Response**
 
+   200 Response with body.
+
    ```
    {
        "username", "username",
        "jwtToken", "JWT k830eAndkJ2oAjmassd9KAs256A",
        "isAuthenticated", true,
+       "type" : "Staff",
        "permissions" : {
            "Residents":"R",
            "Incidents":"R",
