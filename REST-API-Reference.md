@@ -27,7 +27,7 @@ Purpose: Authenticates a user given a username and password.
        "username", "username",
        "jwtToken", "JWT k830eAndkJ2oAjmassd9KAs256A",
        "isAuthenticated", true,
-       "type" : "Staff",
+       "type" : "Staff|Room",
        "permissions" : {
            "Residents":"R",
            "Incidents":"R",
