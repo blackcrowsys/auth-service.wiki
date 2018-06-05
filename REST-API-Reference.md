@@ -36,3 +36,25 @@ Purpose: Authenticates a user given a username and password.
 * **Error Response**
 
     Error Code: `401 Unauthorized`
+
+## Change Password
+Purpose: Change the password of the user given the old password and the new password.
+
+* **URL**
+
+    `/change-password`
+
+* **Method**
+
+    `PUT`
+
+* **Request Body**
+    
+    ```
+    {
+        "username" : "username",
+        "oldPassword" : "oldpassword",
+        "newPassword1" : "newpassword",
+        "newPassword2" : "newpassword"
+    }
+    ```
