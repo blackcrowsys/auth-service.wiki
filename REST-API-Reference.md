@@ -32,3 +32,7 @@ Authenticates a user given a username and password.
        }
    }
    ```
+
+* **Error Response**
+
+    Error Code: `401 Unauthorized`
