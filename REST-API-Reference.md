@@ -11,6 +11,8 @@ Purpose: Authenticates a user given a username and password.
 
 * **Request Body**
     
+    200 Response with body.
+
     ```
     {
         "username" : "username",
