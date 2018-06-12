@@ -40,12 +40,12 @@ Purpose: Authenticates a user given a username and password.
 
     Error Code: `401 Unauthorized`
 
-## Change Password
+## Update Password
 Purpose: Change the password of the user given the old password and the new password.
 
 * **URL**
 
-    `/change-password`
+    `/update-password`
 
 * **Method**
 
