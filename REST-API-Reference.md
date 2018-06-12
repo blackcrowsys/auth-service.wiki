@@ -77,3 +77,36 @@ Purpose: Change the password of the user given the old password and the new pass
         "error" : "The new password is too weak to be stored. Please ensure you have a mix of characters and numbers and a length of 6 or more characters"
     }
     ```
+
+## Forgot Password
+Purpose: When user has forgotten their password, the user receives an email with a link to reset the password.
+
+* **URL**
+
+    `/forgot-password`
+
+* **Method**
+
+    `POST`
+
+* **Request Body**
+    
+    ```
+    {
+        "username" : "username"
+    }
+    ```
+
+* **Response Body**
+
+   Status `200` for username that exists in the system.
+
+    ```
+    {
+        "message" : "An email has been sent to the email address associated with your user account. Please use the link in the email to reset your password."
+    }
+    ```
+
+* **Error Response**
+
+    Error Code: `400 Bad Request` when the username does not exist in the system. No error body.
